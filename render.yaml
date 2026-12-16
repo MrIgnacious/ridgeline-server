@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: ridgeline-relay
+    runtime: python
+    plan: free
+    buildCommand: "true"
+    startCommand: python3 ridgeline_relay.py
